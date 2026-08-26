@@ -1,0 +1,24 @@
+{
+  "name": "@hono-voting/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@hono-voting/db": "workspace:*",
+    "@hono-voting/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@hono-voting/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

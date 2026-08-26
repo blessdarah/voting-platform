@@ -1,0 +1,3 @@
+{
+  "extends": "@hono-voting/config/tsconfig.base.json"
+}
